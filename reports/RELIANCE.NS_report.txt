@@ -1,0 +1,16 @@
+
+Stock Analysis Report: RELIANCE.NS
+
+Highest Price: Ticker
+RELIANCE.NS    1611.800049
+dtype: float64
+Lowest Price: Ticker
+RELIANCE.NS    391.724735
+dtype: float64
+Average Price: Ticker
+RELIANCE.NS    1161.369624
+dtype: float64
+
+Volatility: 0.01772221374312211
+
+Total Records: 1570
